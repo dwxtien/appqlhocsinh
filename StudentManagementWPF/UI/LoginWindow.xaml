@@ -1,0 +1,49 @@
+﻿<Window x:Class="StudentManagementWPF.UI.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Đăng nhập" Height="350" Width="450"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize"
+        Background="#FF3F51B5">
+
+    <Grid Margin="30">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Tiêu đề -->
+        <TextBlock Text="Quản Lý Sinh Viên" FontSize="28" FontWeight="Bold" 
+                   HorizontalAlignment="Center" Foreground="White" Margin="0,0,0,30"/>
+
+        <!-- Username -->
+        <StackPanel Grid.Row="1" Margin="0,0,0,15">
+            <TextBlock Text="Tên đăng nhập" Foreground="White" FontWeight="SemiBold"/>
+            <TextBox x:Name="txtUsername" Height="35" FontSize="14"
+                     Padding="5" BorderThickness="0" 
+                     Background="White" Foreground="Black"/>
+        </StackPanel>
+
+        <!-- Password -->
+        <StackPanel Grid.Row="2" Margin="0,0,0,25">
+            <TextBlock Text="Mật khẩu" Foreground="White" FontWeight="SemiBold"/>
+            <PasswordBox x:Name="txtPassword" Height="35" FontSize="14"
+                         Padding="5" BorderThickness="0" 
+                         Background="White" Foreground="Black"/>
+        </StackPanel>
+
+        <!-- Button -->
+        <Button Content="Đăng nhập" Grid.Row="3" Height="40" Width="160"
+                HorizontalAlignment="Center"
+                Background="White" Foreground="#FF3F51B5" FontWeight="Bold"
+                BorderThickness="0" Cursor="Hand"
+                Click="BtnLogin_Click">
+            <Button.Effect>
+                <DropShadowEffect Color="Black" Direction="270" ShadowDepth="2" Opacity="0.3"/>
+            </Button.Effect>
+        </Button>
+
+    </Grid>
+</Window>
